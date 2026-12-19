@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WeiboVideo Downloader</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="icons/icon48.png" alt="" width="32" height="32">
+  <div>
+    <h1>WeiboVideo Downloader</h1>
+    <p id="tagline">Weibo · Xiaohongshu · Bilibili · Douyin</p>
+  </div>
+</header>
+
+<section class="box">
+  <label id="lbl-url" for="url">Video link</label>
+  <div class="row">
+    <input id="url" type="url" placeholder="Paste a video link…" autocomplete="off">
+    <button id="btn-current" type="button" title="Use current tab">⌖</button>
+  </div>
+  <button id="btn-parse" type="button">Parse &amp; Download</button>
+  <p id="quota"></p>
+  <p id="status" role="status"></p>
+</section>
+
+<section id="result" class="box" hidden>
+  <img id="thumb" alt="" hidden>
+  <h2 id="title"></h2>
+  <div id="formats"></div>
+  <div id="images"></div>
+</section>
+
+<section class="box pro">
+  <div>
+    <strong id="pro-title">Pro: Batch download</strong>
+    <p id="pro-desc">Queue multiple links, auto-save in original quality.</p>
+  </div>
+  <button id="btn-pro" type="button">Coming soon</button>
+</section>
+
+<footer>
+  <a href="https://www.weibovideo.com/" target="_blank" rel="noopener">weibovideo.com</a>
+  <span>·</span>
+  <a href="https://www.weibovideo.com/guide/" target="_blank" rel="noopener" id="lnk-guide">Guides</a>
+</footer>
+<script src="popup.js"></script>
+</body>
+</html>

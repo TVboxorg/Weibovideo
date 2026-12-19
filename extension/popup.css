@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:360px;font:14px/1.45 -apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;color:#1c2430;background:#f6f7f9;padding:14px}
+header{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+header h1{font-size:16px}
+header p{color:#6b7686;font-size:12px}
+.box{background:#fff;border:1px solid #e3e7ee;border-radius:10px;padding:12px;margin-bottom:10px}
+label{font-size:12px;color:#6b7686;display:block;margin-bottom:6px}
+.row{display:flex;gap:6px}
+input{flex:1;min-width:0;padding:9px 10px;border:1px solid #ccd3df;border-radius:8px;font-size:13px}
+input:focus{outline:2px solid #2f6fed;border-color:transparent}
+#btn-current{width:38px;border:1px solid #ccd3df;background:#fff;border-radius:8px;cursor:pointer;font-size:16px}
+#btn-parse{width:100%;margin-top:10px;padding:10px;border:0;border-radius:8px;background:#2f6fed;color:#fff;font-size:14px;font-weight:600;cursor:pointer}
+#btn-parse:disabled{background:#9db9ee;cursor:wait}
+#quota{margin-top:8px;font-size:12px;color:#6b7686;text-align:center}
+#status{margin-top:6px;font-size:13px;text-align:center;min-height:18px}
+#status.err{color:#c0392b}
+#thumb{width:100%;border-radius:8px;margin-bottom:8px}
+#title{font-size:14px;margin-bottom:10px;word-break:break-word}
+.fmt{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-top:1px solid #eef1f6}
+.fmt span{color:#3d4656}
+.fmt a{background:#eaf1fe;color:#2f6fed;text-decoration:none;font-weight:600;padding:6px 14px;border-radius:6px}
+.fmt a:hover{background:#d8e6fd}
+#images{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#images a img{width:72px;height:72px;object-fit:cover;border-radius:6px;display:block}
+.pro{display:flex;justify-content:space-between;align-items:center;gap:10px;background:linear-gradient(135deg,#fff8e6,#fff);border-color:#f0dfae}
+.pro p{font-size:12px;color:#6b7686;margin-top:2px}
+#btn-pro{flex:none;padding:7px 12px;border:1px solid #e3c766;background:#fff;color:#8a6d1a;border-radius:8px;cursor:pointer;font-weight:600}
+footer{text-align:center;font-size:12px;color:#98a2b3}
+footer a{color:#6b7686;text-decoration:none}
+footer a:hover{color:#2f6fed}
